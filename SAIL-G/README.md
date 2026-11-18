@@ -25,7 +25,8 @@ SAIL-G/
 ## Installation
 
 ```bash
-git clone https://github.com/[user]/SAIL-G.git && cd SAIL-G
+git clone https://github.com/messaoudifadwa67-a11y/SAIL-G.git
+cd SAIL-G/SAIL-G
 pip install -r requirements.txt
 python -m sailg --help
 ```
