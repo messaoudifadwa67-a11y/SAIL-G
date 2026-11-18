@@ -1,7 +1,7 @@
 # SAIL-G: Training-Free Generative Replay for Continual Learning on Multi-Site Brain Networks
 
 Code for the article *"SAIL-G: Training-Free Generative Replay for Continual Learning on Multi-Site Brain Networks"*
-(Fadwa [Surname], Rebh Soltani, Hela Ltifi — University of Kairouan).
+(Fadwa Messaoudi, Rebh Soltani, Hela Ltifi — University of Kairouan).
 
 SAIL-G learns hospitals one after another. Instead of storing patients, it keeps one closed-form, low-rank
 Gaussian per site and class, and replays labelled synthetic connectomes through a GCN with teacher distillation.
