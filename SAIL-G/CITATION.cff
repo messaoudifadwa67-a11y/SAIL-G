@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "SAIL-G: Training-Free Generative Replay for Continual Learning on Multi-Site Brain Networks"
+version: "6.3"
+license: MIT
+authors:
+  - family-names: "[Surname]"
+    given-names: "Fadwa"
+  - family-names: "Soltani"
+    given-names: "Rebh"
+  - family-names: "Ltifi"
+    given-names: "Hela"
+repository-code: "https://github.com/[user]/SAIL-G"
