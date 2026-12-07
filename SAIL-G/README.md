@@ -1,6 +1,6 @@
-# SAIL-G: Training-Free Generative Replay for Continual Learning on Multi-Site Brain Networks
+# SAIL-G: Closed-form Gaussian replay for updating brain-network diagnosis across hospitals without storing patient connectomes
 
-Code for the article *"SAIL-G: Training-Free Generative Replay for Continual Learning on Multi-Site Brain Networks"*
+Code for the article *"SAIL-G: Closed-form Gaussian replay for updating brain-network diagnosis across hospitals without storing patient connectomes"*
 (Fadwa Messaoudi, Rebh Soltani, Hela Ltifi — University of Kairouan).
 
 SAIL-G learns hospitals one after another. Instead of storing patients, it keeps one closed-form, low-rank
